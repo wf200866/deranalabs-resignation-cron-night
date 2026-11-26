@@ -1,4 +1,9 @@
-"""Writes the one-line resignation letter of a forgotten 3 a.m. cron job."""
+"""Write the one-line resignation letter of a forgotten 3 a.m. cron job.
+
+The letter goes to /output/entry.txt as plain UTF-8; the file is chmod 0644 so
+the sandbox collector (running as another user) can read it, and only the file
+is touched -- never /output itself.
+"""
 
 import os
 
